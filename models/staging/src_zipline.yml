@@ -1,0 +1,9 @@
+version: 2
+sources:
+  - name: zipline
+    database: zipline
+    schema: zipline
+    tables:
+      - name: facilities
+      - name: products
+      - name: fulfillment
